@@ -45,7 +45,7 @@ End Time: 20:30-21:30 (depending on venue)
   - [ ] At the official start time, announce the *real* start time (ca. 15 min later)
   - [ ] Ask the speaker to get set up
   - [ ] Give a short introduction of Queer Code London (reason for the group, slack channel, newsletter)
-   =- [ ] Remind both the speakers and attendees about the Code of Conduct and the [photo policy](https://github.com/qcldn/docs/blob/master/photo_policy.md)
+  - [ ] Remind both the speakers and attendees about the Code of Conduct and the [photo policy](https://github.com/qcldn/docs/blob/master/photo_policy.md)
   - [ ] Ask venue host to do the housekeeping announcements
   - [ ] Mention about the license raffle (if there is one), create a list where people can enter with the name they have on meetup.com
   - When handing off to the speaker:
