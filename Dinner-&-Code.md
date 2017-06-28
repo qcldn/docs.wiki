@@ -55,9 +55,9 @@ At the unofficial start time
 
 When handing off to the speaker
 
-    - [ ] Check to see whether they are set up
-    - [ ] Introduce them
-    - [ ] Ask for a round of applause
+  - [ ] Check to see whether they are set up
+  - [ ] Introduce them
+  - [ ] Ask for a round of applause
 
 After the talk
 
