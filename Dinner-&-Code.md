@@ -47,7 +47,7 @@ End Time: 20:30-21:30 (depending on venue)
 
 At the unofficial start time
 
-  - [ ] Give a short introduction of Queer Code London (reason for the group, slack channel, newsletter)
+  - [ ] Give a short introduction of Queer Code London (reason for the group, slack channel, newsletter, how to get involved in organising)
   - [ ] remind people of the food and to respect peoples pronouns (ask for people to put it on their nametag if they're comfortable)
   - [ ] Remind both the speakers and attendees about the Code of Conduct and the [photo policy](https://github.com/qcldn/docs/blob/master/photo_policy.md)
   - [ ] Ask venue host to do the housekeeping announcements
