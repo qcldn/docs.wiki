@@ -44,19 +44,32 @@ End Time: 20:30-21:30 (depending on venue)
   - [ ] Find the speaker and introduce yourself, ask how they'd like to be announced
   - [ ] At the official start time, announce the *real* start time (ca. 15 min later)
   - [ ] Ask the speaker to get set up
+
+At the unofficial start time
+
   - [ ] Give a short introduction of Queer Code London (reason for the group, slack channel, newsletter)
+  - [ ] remind people of the food and to respect peoples pronouns (ask for people to put it on their nametag if they're comfortable)
   - [ ] Remind both the speakers and attendees about the Code of Conduct and the [photo policy](https://github.com/qcldn/docs/blob/master/photo_policy.md)
   - [ ] Ask venue host to do the housekeeping announcements
   - [ ] Mention about the license raffle (if there is one), create a list where people can enter with the name they have on meetup.com
-  - When handing off to the speaker:
+
+When handing off to the speaker
+
     - [ ] Check to see whether they are set up
     - [ ] Introduce them
     - [ ] Ask for a round of applause
-  - [ ] After the talk, facilitate a Q&A.
+
+After the talk
+
+  - [ ] facilitate a Q&A.
   - [ ] Remind people that it's encouraged to code together and ask people if they have any projects they want people to join for the evening (ok if there are none).
   - [ ] remind people about the time we need to leave the space
   - [ ] Announce the winner of the raffle
   - [ ] Close up by thanking everyone
+
+5 minutes before we need to leave
+ 
+  - [ ] kindly ask people to get ready to leave and make an effort to leave the venue by the agreed time
 
 ## Being a Host/Facilitator
 
