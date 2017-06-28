@@ -8,26 +8,26 @@ End Time: 20:30-21:30 (depending on venue)
   
 ## Four Weeks Before
 
-    - [ ] Create draft for meetup event copying from an existing one. 
-    - [ ] confirm the venue and date/time
-    - [ ] if new venue, update "how to find us", address and accessibility
-    - [ ] Find a speaker for a 30-45min talk. You will need:
-    - [ ] Talk title
-    - [ ] Talk description
-    - [ ] Speaker name
-    - [ ] Short bio
-    - [ ] Email address
-    - [ ] Twitter handle
+  - [ ] Create draft for meetup event copying from an existing one. 
+  - [ ] confirm the venue and date/time
+  - [ ] if new venue, update "how to find us", address and accessibility
+  - [ ] Find a speaker for a 30-45min talk. You will need:
+  - [ ] Talk title
+  - [ ] Talk description
+  - [ ] Speaker name
+  - [ ] Short bio
+  - [ ] Email address
+  - [ ] Twitter handle
 
 ## Up To Two Weeks Before
 
-    - [ ] find a host who will be at the event and facilitate
-    - [ ] Confirm all other details and announce the meetup
+  - [ ] find a host who will be at the event and facilitate
+  - [ ] Confirm all other details and announce the meetup
 
 ## One Week Before
 
-    - [ ] remind speaker and venue via email
-    - [ ] Let them know who will be facilitating on the day
+  - [ ] remind speaker and venue via email
+  - [ ] Let them know who will be facilitating on the day
 
 ## One Day Before
 
