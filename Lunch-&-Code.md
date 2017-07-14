@@ -5,6 +5,7 @@
 ## People required
 - Someone to do intros and announcements
 - Someone who can open and close shop (Dan/Daniel)
+- Someone to be responsible for photo taking
 
 - Ensure lunch is ordered by Friday 11am -- have it arrive for 1pm, use the 9 Back Hill address
 
